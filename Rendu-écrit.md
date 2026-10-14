@@ -3,7 +3,6 @@ TP de groupe – Site vitrine Festival
 1. Dépôt et organisation
 
 Lien du dépôt : https://github.com/FicelloScript/Festival
-📸 Capture du tableau GitHub Projects (Kanban)
 Organisation : main protégée (1 approbation obligatoire, aucun push direct), branches Dev (intégration) et Preprod (préproduction). Chaque tâche a une issue assignée et étiquetée, une branche type/numero-description et une Pull Request liée par Closes #n. Règles détaillées dans le README et le CONTRIBUTING.
 
 2. Le conflit
@@ -16,7 +15,6 @@ Comment : après le merge de la première PR dans Dev, le second membre a fait g
 3. Une PR et ce que la revue a fait changer
 
 PR de la page Activités : la revue a demandé (Request changes) de sortir le CSS du fichier HTML pour le placer dans style.css. L’auteur a corrigé dans un nouveau commit sur sa branche, puis la PR a été approuvée.
-📸 Capture de la PR avec la revue et le commit de correction
 
 4. Hotfix et membre absent
 
